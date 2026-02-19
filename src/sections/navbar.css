@@ -1,0 +1,73 @@
+
+.menu-toggle {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+  z-index: 1001;
+  background-color: white;
+  padding: 8px 16px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.menu-toggle:hover {
+  background-color: #f0f0f0;
+}
+
+/* ----- Overlay Menu (hidden par défaut) ----- */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom right, #729FD9,#E1EEFF);
+  color: #fff;
+  transition: right 0.5s ease-in-out;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* ----- Quand menu est ouvert ----- */
+.menu-overlay.open {
+  right: 0;
+}
+
+/* ----- Liste de liens ----- */
+.menu-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.menu-content li {
+  margin: 1.2rem 0;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+.menu-content a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover & Active effect */
+.menu-content a:hover,
+.menu-content a:focus,
+.menu-content a:active {
+  color: #C2DDFF;
+  transform: scale(1.1);
+  text-shadow: 0 0 8px #C2DDFF, 0 0 12px rgba(114, 159, 217, 0.5);
+}
+
